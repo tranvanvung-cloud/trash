@@ -79,7 +79,6 @@ Pi 4B hỗ trợ nhiều cổng UART phần cứng. Kích hoạt thông qua `ras
 ### 3.3. ESP32 #2 (Actuators Node)
 | Linh Kiện | Chân ESP32 | Ghi chú / Cấu hình |
 | :--- | :--- | :--- |
-| **Mạch A4988 (Mâm xoay)**| `D22` (STEP), `D19` (DIR), `D23` (EN) | Thư viện `AccelStepper` |
 | **Mạch L298N (Di chuyển)**| `D12` (IN1), `D14` (IN2), `D26` (IN3), `D27` (IN4)<br>`D13` (ENA), `D15` (ENB) | Phát PWM cho ENA, ENB điều tốc |
 | **3x Servo** | `D5`, `D18`, `D21` | Phát PWM mở nắp/cơ cấu phụ |
 | **Cảm biến Dò Line** | `D4` (Left), `D2` (Right), `D34` (Center) | Đọc Digital/Analog tùy loại sensor |
